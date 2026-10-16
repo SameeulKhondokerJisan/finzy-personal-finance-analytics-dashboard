@@ -1,4 +1,4 @@
-# 💰 Finzy — AI Powered Personal Finance Management System
+# 💰 Finzy — Personal Finance Analytics Dashboard (AI-powered)
 
 
 **Finzy** is a modern, intelligent personal finance management application that helps you track expenses, manage budgets, and gain deep financial insights — all powered by **Google Gemini AI**.
@@ -93,18 +93,26 @@ Finzy/
 ├── inngest/              # Background job functions
 ├── public/               # Static assets
 └── README.md
+```
 
-⚙️ Installation & Setup
-1. Clone the repository
+## ⚙️ Installation & Setup
 
-git clone https://github.com/jeorb08/Finzyy_AI-assited_Expense_management_system.git
-cd Finzyy_AI-assited_Expense_management_system
+**1. Clone the repository**
 
-2. Install dependencies
+```bash
+git clone https://github.com/SameeulKhondokerJisan/finzyy-ai-assisted-expense-management-system.git
+cd finzyy-ai-assisted-expense-management-system/finzyy/code
+```
+
+**2. Install dependencies**
+
+```bash
 npm install
+```
 
-3. Environment Variables
-Create a .env file in the root directory:
+**3. Environment variables** — create a `.env` file in the project root:
+
+```bash
 # Database
 DATABASE_URL="postgresql://..."
 
@@ -123,19 +131,28 @@ ARCJET_KEY="your-arcjet-key"
 
 # Inngest
 INNGEST_EVENT_KEY="your-inngest-key"
+```
 
-4. Database Migration
+**4. Database migration**
+
+```bash
 npx prisma migrate dev
 npx prisma generate
+```
 
-5. Run the development server
+**5. Run the development server**
+
+```bash
 npm run dev
+```
 
-🔐 Security Features
+## 🔐 Security Features
 
-API rate limiting with Arcjet
-Protected routes & authentication
-Input validation & sanitization
-Secure database queries with Prisma
-# finzyy_ai-assited_expense_management_system-main
-# finzyy_ai-assited_expense_management_system-main
+- API rate limiting with Arcjet
+- Protected routes & authentication
+- Input validation & sanitization
+- Secure database queries with Prisma
+
+## 👤 Author
+
+**Sameeul Khondoker Jisan** — Data Analyst · [Portfolio](https://sameeulkhondokerjisan.github.io/my-portfolio/) · [LinkedIn](https://www.linkedin.com/in/mrkhondoker/)
