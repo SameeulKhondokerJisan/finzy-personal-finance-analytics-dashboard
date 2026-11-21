@@ -100,8 +100,8 @@ Finzy/
 **1. Clone the repository**
 
 ```bash
-git clone https://github.com/SameeulKhondokerJisan/finzyy-ai-assisted-expense-management-system.git
-cd finzyy-ai-assisted-expense-management-system/finzyy/code
+git clone https://github.com/SameeulKhondokerJisan/finzy-personal-finance-analytics-dashboard.git
+cd finzy-personal-finance-analytics-dashboard/finzyy/code
 ```
 
 **2. Install dependencies**
