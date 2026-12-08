@@ -4,7 +4,7 @@ A personal finance web app built with Next.js: accounts and transactions, receip
 
 ## Repository status
 
-This repository holds the Next.js App Router pages and route handlers in `finzyy/code/app/`. The rest of the project is **not in the repository yet**: the shared UI components (`components/`), server actions (`actions/`), hooks (`hooks/`), category data (`data/`), the Prisma schema, the e-mail templates, the Inngest functions and `package.json`. The code here cannot be installed or run on its own until those files are added.
+This repository holds the Next.js App Router pages and route handlers in `finzyy/code/app/`. The rest of the project is not in the repository yet: the shared UI components (`components/`), server actions (`actions/`), hooks (`hooks/`), category data (`data/`), the Prisma schema, the e-mail templates, the Inngest functions and `package.json`. The code here cannot be installed or run on its own until those files are added.
 
 ## Features in the code
 
@@ -49,4 +49,4 @@ MIT. See [LICENSE](LICENSE).
 
 ## Author
 
-Sameeul Khondoker Jisan · [Portfolio](https://sameeulkhondokerjisan.github.io/my-portfolio/) · [LinkedIn](https://www.linkedin.com/in/mrkhondoker/)
+Sameeul Khondoker Jisan ([portfolio](https://sameeulkhondokerjisan.github.io/my-portfolio/), [LinkedIn](https://www.linkedin.com/in/mrkhondoker/))
