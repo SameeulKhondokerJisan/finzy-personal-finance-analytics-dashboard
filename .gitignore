@@ -1,7 +1,9 @@
 node_modules/
 .next/
 out/
+# Environment files hold API keys and database URLs; only the example file is committed.
 .env
-.env*.local
+.env.*
+!.env.example
 .DS_Store
 *.log
