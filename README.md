@@ -1,158 +1,52 @@
-# 💰 Finzy — Personal Finance Analytics Dashboard (AI-powered)
+# Finzy: AI-Assisted Personal Finance Dashboard
 
+A personal finance web app built with Next.js: accounts and transactions, receipt scanning with Google Gemini, category budgets with alerts, charts and a monthly summary.
 
-**Finzy** is a modern, intelligent personal finance management application that helps you track expenses, manage budgets, and gain deep financial insights — all powered by **Google Gemini AI**.
+## Repository status
 
-Built with **Next.js**, **Prisma**, **Supabase**, and **Gemini AI**, Finzy delivers a complete industry-level experience with automation, beautiful visualizations, and smart recommendations.
+This repository holds the Next.js App Router pages and route handlers in `finzyy/code/app/`. The rest of the project is not in the repository yet: the shared UI components (`components/`), server actions (`actions/`), hooks (`hooks/`), category data (`data/`), the Prisma schema, the e-mail templates, the Inngest functions and `package.json`. The code here cannot be installed or run on its own until those files are added.
 
-## ✨ Key Features
+## Features in the code
 
-### 💳 Multi-Account Expense Management
-- Track expenses across **Cash**, **Bank Accounts**, **Digital Wallets** and more
-- Clear separation for better financial visibility
+| Feature | Where |
+|---|---|
+| Accounts with balances and an account chart | `app/(main)/account/[id]/`, `account/_components/account-chart.jsx` |
+| Transaction table with filters, search and bulk delete | `account/_components/transaction-table.jsx` |
+| Receipt scanning with Google Gemini (amount, date, category, merchant) | `transaction/_components/recipt-scanner.jsx` |
+| Create and edit transactions | `transaction/_components/transaction-form.jsx` |
+| Dashboard with account cards, budget progress and an overview | `dashboard/_components/` |
+| Monthly summary with charts and filters | `summary/` |
+| AI chat about your spending | `account/ai/_components/ai-chat.jsx` |
+| Background jobs (budget alerts, monthly reports) | `app/api/inngest/route.js` (functions not included) |
 
-### 🧾 Smart Receipt Scanning (AI-Powered)
-- Upload receipt images → AI automatically extracts:
-  - Amount
-  - Category
-  - Date
-  - Merchant Name
-- Powered by **Google Gemini AI**
+## Tech stack
 
-### 🔍 Advanced Filtering & Search
-- Filter by date, category, amount range
-- Powerful search across all transactions
+| Layer | Technology |
+|---|---|
+| Frontend | Next.js (App Router), React, Tailwind CSS, shadcn/ui, Recharts |
+| Backend | Next.js server actions and route handlers |
+| Database | PostgreSQL (Supabase) through Prisma |
+| AI | Google Gemini API |
+| Background jobs and e-mail | Inngest, React Email |
+| Security | Arcjet rate limiting |
 
-### 📊 Rich Visualizations
-- **Pie Charts** – Category-wise spending
-- **Bar Charts** – Comparison views
-- **Line Charts** – monthly spending trends
+## Configuration used by the full project
 
-### 🎯 Budget Planning & Alerts
-- Set monthly budgets by category
-- Real-time budget utilization tracking
-- **Budget exceed alerts** via email + in-app notifications
-
-### 📄 Monthly Reports
-- Automatically generated reports including:
-  - Total Income
-  - Total Expense
-  - Net Savings
-  - Category breakdown
-
-### 🤖 Intelligent AI Insights
-- Automatic expense categorization
-- Personalized spending suggestions  
-  *Example: "You're spending too much on dining out. Reducing 20% could save you ₹8,400 this year."*
-
-### 🛠️ Additional Features
-- Bulk delete transactions
-- Expense summary dashboard
-- Secure and protected routes
-
-## 🚀 Tech Stack
-
-| Layer              | Technology                          |
-|--------------------|-------------------------------------|
-| **Frontend**       | Next.js (App Router), React, Tailwind CSS, Shadcn UI |
-| **Backend**        | Next.js API Routes                  |
-| **ORM**            | Prisma ORM (v6)                     |
-| **Database**       | PostgreSQL (Supabase)               |
-| **AI**             | Google Gemini AI                    |
-| **Background Jobs**| Inngest                             |
-| **Email**          | React Email + Inngest               |
-| **Security**       | Arcjet (Rate Limiting), Input Validation |
-
-## 🏗️ System Architecture
-
-Frontend (Next.js + React)
-↓
-Next.js API Routes
-↓
-Prisma ORM
-↓
-PostgreSQL (Supabase)
-↓
-Google Gemini AI + Inngest Jobs
-
-
-## 📁 Project Structure
+The complete project reads these environment variables:
 
 ```bash
-Finzy/
-├── app/                  # Next.js App Router pages
-│   ├── dashboard/
-│   ├── transactions/
-│   ├── budget/
-│   └── summary/
-├── components/           # Reusable UI components
-├── actions/              # Server Actions
-├── lib/                  # Utilities & configurations
-├── prisma/               # Prisma schema & migrations
-├── emails/               # React Email templates
-├── inngest/              # Background job functions
-├── public/               # Static assets
-└── README.md
-```
-
-## ⚙️ Installation & Setup
-
-**1. Clone the repository**
-
-```bash
-git clone https://github.com/SameeulKhondokerJisan/finzy-personal-finance-analytics-dashboard.git
-cd finzy-personal-finance-analytics-dashboard/finzyy/code
-```
-
-**2. Install dependencies**
-
-```bash
-npm install
-```
-
-**3. Environment variables** — create a `.env` file in the project root:
-
-```bash
-# Database
 DATABASE_URL="postgresql://..."
-
-# Authentication
-NEXTAUTH_SECRET="your-super-secret-key"
-
-# AI
 GEMINI_API_KEY="your-gemini-api-key"
-
-# Supabase
 SUPABASE_URL="https://your-project.supabase.co"
 SUPABASE_ANON_KEY="your-anon-key"
-
-# Security
 ARCJET_KEY="your-arcjet-key"
-
-# Inngest
 INNGEST_EVENT_KEY="your-inngest-key"
 ```
 
-**4. Database migration**
+## License
 
-```bash
-npx prisma migrate dev
-npx prisma generate
-```
+MIT. See [LICENSE](LICENSE).
 
-**5. Run the development server**
+## Author
 
-```bash
-npm run dev
-```
-
-## 🔐 Security Features
-
-- API rate limiting with Arcjet
-- Protected routes & authentication
-- Input validation & sanitization
-- Secure database queries with Prisma
-
-## 👤 Author
-
-**Sameeul Khondoker Jisan** — Data Analyst · [Portfolio](https://sameeulkhondokerjisan.github.io/my-portfolio/) · [LinkedIn](https://www.linkedin.com/in/mrkhondoker/)
+Sameeul Khondoker Jisan ([portfolio](https://sameeulkhondokerjisan.github.io/my-portfolio/), [LinkedIn](https://www.linkedin.com/in/mrkhondoker/))
